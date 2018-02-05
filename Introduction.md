@@ -1,6 +1,6 @@
 The general process of utilizing vision processing involves taking an image, performing some sort of analysis on the image, sending the analyzed data whether it's coordinates or rgb values to the robot, and having the robot perform some function based on that data.
 
-Some pseudocode of a robot turning towards a green blob would look like:
+The flowchart of a robot turning towards a green blob would look like:
 ![Flowchart of Vision Processing](https://i.imgur.com/zi3577Y.png)
 
 The process can be summed up simply as 
