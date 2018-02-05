@@ -8,3 +8,4 @@ This should hopefully be fairly straight forward.
 *Check Version on rpi*
 ## Opencv **3+** installation and building 
 [Helpful Guide](https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/)
+## Robot Network tables ##
