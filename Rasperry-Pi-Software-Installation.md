@@ -9,3 +9,6 @@ This should hopefully be fairly straight forward.
 ## Opencv **3+** installation and building 
 [Helpful Guide](https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/)
 ## Robot Network tables ##
+
+***
+After all of this software is installed, you are ready to move on to designing vision.  If you manage to install all of this stuff, the rest is easy.
