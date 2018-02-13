@@ -1,0 +1,1 @@
+This should be relatively easy, follow [robotpy's tutorial]() http://robotpy.readthedocs.io/en/stable/install/pynetworktables.html#install-pynetworktables
