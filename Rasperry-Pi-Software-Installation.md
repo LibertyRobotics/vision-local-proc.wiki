@@ -7,10 +7,8 @@ This should hopefully be fairly straight forward.
 ## Python 3.x installation
 *Check Version on rpi*
 ## Opencv **3+** installation and building 
-[Software written by Jesus if it works](https://github.com/WPIRoboticsProjects/opencv-installer)
-
-[Helpful Guide](https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/)
+Thanks to modern technology, opencv 3+ can be installed by using `$ sudo apt-get install opencv-python`.  In the old days you had to manually build opencv3 which could take hours.  Repo code is tested w/ 3.4.
 ## Robot Network tables ##
-
+`$ sudo apt-get install pynetworktables` This library contains wpi's network tables.
 ***
 After all of this software is installed, you are ready to move on to designing vision.  If you manage to install all of this stuff, the rest is easy.
