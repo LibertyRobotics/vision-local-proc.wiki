@@ -6,5 +6,5 @@
     * [Raspberry Pi Stuff](https://github.com/LibertyRobotics/vision-local-proc/wiki/Rasperry-Pi-Software-Installation)
     * [Grip Installation](https://github.com/LibertyRobotics/vision-local-proc/wiki/Installing-Grip)
 * [Software Usage Guides]()
-    * [GRIP](https://github.com/LibertyRobotics/vision-local-proc/wiki/Using-Grip/_edit)
+    * [GRIP](https://github.com/LibertyRobotics/vision-local-proc/wiki/Using-Grip)
 
