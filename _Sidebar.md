@@ -13,4 +13,5 @@
 #### Step-by-step Guide
 * [Overview](https://github.com/LibertyRobotics/vision-local-proc/wiki/Step-by-step-Guide-Overview)
 * [Basic Setup](https://github.com/LibertyRobotics/vision-local-proc/wiki/S-b-S-Setup)
+* [Network Tables](https://github.com/LibertyRobotics/vision-local-proc/wiki/Getting-NetworkTables-to-work)
 
