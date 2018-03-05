@@ -1,0 +1,3 @@
+Open up shuffleboard on your laptop and connect to your robot.  Once connected, the left should look like [this](https://s3.amazonaws.com/screensteps_live/image_assets/assets/001/218/025/medium/ca92f828-ae9c-4cc2-8b76-447570b6eb8a.png?1515102726).  Don't worry about stuff in the right side of the board.  Turn on the robot and make sure the motor powers increase, proving that shuffleboard is working as expected.
+
+Create a test entry in your roboInit method using the NetworkTables reference on the sidebar.  Something should showup.  Follow the NetworkTables reference instructions for your coprocessor as well, and run that program.  You should now see that entry in shuffleboard.  After you have that working, the next step is to get a pipeline generated.
