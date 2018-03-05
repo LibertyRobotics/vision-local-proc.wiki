@@ -11,4 +11,6 @@
     * [GRIP](https://github.com/LibertyRobotics/vision-local-proc/wiki/Using-Grip)
     * [NetworkTables](https://github.com/LibertyRobotics/vision-local-proc/wiki/Transferring-and-Receiving-Table-Values)
 #### Step-by-step Guide
+* [Overview](https://github.com/LibertyRobotics/vision-local-proc/wiki/Step-by-step-Guide-Overview)
+* [Basic Setup](https://github.com/LibertyRobotics/vision-local-proc/wiki/S-b-S-Setup)
 
