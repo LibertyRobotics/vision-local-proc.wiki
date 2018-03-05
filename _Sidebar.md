@@ -1,6 +1,6 @@
 ### Glorious Sidebar ###
 [Home](https://github.com/LibertyRobotics/vision-local-proc/wiki)
-* [Overview of Vision](https://github.com/LibertyRobotics/vision-local-proc/wiki/Overview)
+* [Vision - What and Why?](https://github.com/LibertyRobotics/vision-local-proc/wiki/Overview)
 * [Theory of Vision](https://github.com/LibertyRobotics/vision-local-proc/wiki/Theory-to-Vision-Processing)
 * [Setup](https://github.com/LibertyRobotics/vision-local-proc/wiki/Setup)
     * [General Resources](https://github.com/LibertyRobotics/vision-local-proc/wiki/General-Resources)
