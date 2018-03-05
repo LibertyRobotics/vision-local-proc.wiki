@@ -8,5 +8,8 @@ This guide will assume you have access to the following:
 * Internet connection
 * Several hours
 
+### What this guide covers
+After this guide, you will be able to send coordinates of a green square captured via camera to the rio, and have the robot rotate towards it.
+
  
 
