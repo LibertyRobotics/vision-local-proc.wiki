@@ -1,2 +1,12 @@
 This guide will assume you have access to the following: 
-    * A raspberry pi or some linux co-processor (laptop, jetson, etc)
+    
+* A raspberry pi or some linux co-processor (laptop, jetson, etc)
+* An Ethernet cable (ignore if co-processor has wifi)
+* A programming laptop (for creating pipelines)
+* A usb camera (can use integrated webcams if you wish)
+* A working robot with a robo rio.
+* Internet connection
+* Several hours
+
+ 
+
