@@ -1,5 +1,5 @@
 ## Painless Installation ##
-*Note: This is easier to use on a laptop that is more powerful than an rpi. It makes generating good code easier.  This does not have to go on the rpi.*
+*Note: GRIP only serves the purpose of generating vision good.  As such, this can be installed on a powerful computer to work on an algorithm.  Once generated, the code can be simply moved to whichever board will actually be processing and sending data.*
 
 Download the appropriate version for whichever operating system you use **[here](https://github.com/WPIRoboticsProjects/GRIP/releases)**.
 If on linux do the ``` $ tar -xzf``` and all that.
