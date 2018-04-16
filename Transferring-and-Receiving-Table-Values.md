@@ -36,4 +36,6 @@ while True:
 table.putNumber('arbitraryEntryName', 4488)
 ```
 
+When actually using real code, you'll be pushing new values every time the loop is called, in which case just repeat the last line.
+
  
