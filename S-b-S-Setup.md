@@ -1,7 +1,7 @@
 On the designated co-processor, install:
 * pynetworktables
 * python 3.5
-* opencv
+* opencv 3.4 or above
 * git (somewhat optional)
 
 On the development computer, install:
