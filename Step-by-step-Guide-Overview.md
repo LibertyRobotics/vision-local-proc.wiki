@@ -10,6 +10,12 @@ This guide will assume you have access to the following:
 
 ### What this guide covers
 After this guide, you will be able to send coordinates of a green square captured via camera to the rio, and have the robot rotate towards it.
-
+### Steps
+Install necessary software.
+Generate vision code using GRIP.
+Add network table code to a runner file.
+Have runner file use vision pipeline.
+Take network values.
+Do stuff.
  
 
